@@ -72,7 +72,7 @@ Powered by the **Unbounded / World Law Alliance (WLA)** enterprise design system
 │   └── Style.css               # Clean White & Emerald Green Stylesheet (Zero Radius, 1400px Max-Width)
 │
 ├── Document/
-│   ├── cv shubham.pdf          # Professional Resume PDF (Active Download)
+│   ├── Shubham-Kumar-Verma-Resume.pdf  # Professional Resume PDF (Active Download)
 │   └── ShubhamKumarVermaResume (4).pdf
 │
 ├── Image/                      # Profile Photo & Project Screenshots
