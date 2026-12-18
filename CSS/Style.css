@@ -2684,3 +2684,192 @@ body:has(#theme-toggle-cb:checked),
     padding: 20px;
   }
 }
+
+/* ==========================================================================
+   17. PURE CSS ENTERPRISE ANIMATIONS & MICRO-INTERACTIONS (ZERO JS)
+   ========================================================================== */
+
+/* Project Card Top Accent Sweep Line */
+.project-card-clean::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--ub-olive);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.28s ease;
+  z-index: 2;
+}
+
+.project-card-clean:hover::before {
+  transform: scaleX(1);
+}
+
+/* Subtle Icon & Arrow Micro-Motion */
+.btn-primary-green i,
+.btn-outline-clean i,
+.btn-card-primary i {
+  transition: transform 0.22s ease;
+}
+
+.btn-primary-green:hover i,
+.btn-outline-clean:hover i,
+.btn-card-primary:hover i {
+  transform: translateX(3px);
+}
+
+.tech-clean-pill i {
+  transition: transform 0.22s ease;
+}
+
+.tech-clean-pill:hover i {
+  transform: scale(1.15);
+}
+
+/* Motion-Safe Animations */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* 1. Hero Entrance Stagger Animation */
+  @keyframes svHeroEnter {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero-copy-wrap .badge-mint-clean {
+    animation: svHeroEnter 0.45s ease both;
+    animation-delay: 0.04s;
+  }
+
+  .hero-copy-wrap .hero-clean-title {
+    animation: svHeroEnter 0.5s ease both;
+    animation-delay: 0.1s;
+  }
+
+  .hero-copy-wrap .hero-typed-row {
+    animation: svHeroEnter 0.5s ease both;
+    animation-delay: 0.16s;
+  }
+
+  .hero-copy-wrap .hero-desc-p {
+    animation: svHeroEnter 0.5s ease both;
+    animation-delay: 0.22s;
+  }
+
+  .hero-copy-wrap .hero-btn-group {
+    animation: svHeroEnter 0.5s ease both;
+    animation-delay: 0.28s;
+  }
+
+  .hero-copy-wrap .hero-status-strip {
+    animation: svHeroEnter 0.5s ease both;
+    animation-delay: 0.34s;
+  }
+
+  .hero-card-col .hero-profile-card {
+    animation: svHeroEnter 0.55s ease both;
+    animation-delay: 0.18s;
+  }
+
+  /* 2. Blinking Developer Cursor on Role Subtitle */
+  @keyframes svCaretBlink {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+  }
+
+  .typed-text-keyword::after {
+    content: "|";
+    display: inline-block;
+    margin-left: 4px;
+    font-weight: 800;
+    color: var(--ub-olive);
+    animation: svCaretBlink 1s steps(1) infinite;
+  }
+
+  /* 3. Live Availability Status Pulse */
+  @keyframes svStatusRing {
+    0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45); }
+    70% { box-shadow: 0 0 0 6px rgba(22, 163, 74, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+  }
+
+  .chip-pulse-dot {
+    animation: pulseDot 2s infinite ease-in-out, svStatusRing 2s infinite ease-out;
+  }
+
+  @keyframes svTagBorderPulse {
+    0%, 100% { border-color: var(--ub-line2); }
+    50% { border-color: var(--ub-olive); }
+  }
+
+  .hero-status-tag {
+    animation: svTagBorderPulse 2.8s ease-in-out infinite;
+  }
+
+  /* 4. Smooth Details Accordion Content Reveal (FAQ & Project Highlights) */
+  @keyframes svDetailsOpen {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .faq-item-box[open] .faq-answer-body,
+  .project-highlights-details[open] ul {
+    animation: svDetailsOpen 0.25s ease both;
+  }
+
+  /* 5. Pure CSS Scroll-Driven Card Reveal (Modern Chromium / Safari) */
+  @supports (animation-timeline: view()) {
+    @keyframes svRevealCard {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .metric-cell-box,
+    .experience-card-item,
+    .project-card-clean,
+    .service-card-clean,
+    .edu-column-card,
+    .contact-cell-card,
+    .faq-item-box {
+      animation: svRevealCard linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 20%;
+    }
+  }
+
+  /* 6. Subtle Resume Modal Pop-In */
+  @keyframes svModalIn {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.985);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .sv-target-modal:target .sv-modal-card {
+    animation: svModalIn 0.24s ease both;
+  }
+}
