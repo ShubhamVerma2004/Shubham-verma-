@@ -62,10 +62,17 @@ Powered by the **Unbounded / World Law Alliance (WLA)** enterprise design system
 
 ## 📁 Clean File Structure
 ```
-├── index.html                  # Master Single-Page Developer Portfolio (Pure HTML, Microdata SEO & Zero JS)
+├── .github/
+│   ├── workflows/ci-cd.yml     # GitHub Actions CI/CD Pipeline (Validation + Artifact Packaging)
+│   └── scripts/validate_site.py# Automated HTML, CSS, SEO, JSON-LD & Asset Checker
+├── index.html                  # Master Single-Page Developer Portfolio (Pure HTML, JSON-LD + Microdata SEO)
+├── 404.html                    # Custom 404 Page
+├── netlify.toml                # Netlify Continuous Deployment Config
+├── _headers                    # Netlify Security, Cache-Control & X-Robots-Tag Headers
 ├── robots.txt                  # Search Engine Crawler Directives
-├── sitemap.xml                 # XML Sitemap for Google Indexing
+├── sitemap.xml                 # XML Sitemap (Pages, Image & Resume PDF)
 ├── manifest.webmanifest        # Web App Manifest
+├── googlec6f1e1e36cfe49f0.html # Google Search Console Ownership Verification
 ├── README.md                   # Complete Documentation
 │
 ├── CSS/
@@ -76,7 +83,8 @@ Powered by the **Unbounded / World Law Alliance (WLA)** enterprise design system
 │   └── ShubhamKumarVermaResume (4).pdf
 │
 ├── Image/                      # Profile Photo & Project Screenshots
-│   ├── shubham.jpeg            # Clean Hero & About Profile Photo (1086x1448)
+│   ├── er-shubham-kumar-verma.jpeg # SEO Primary Portrait Photo (1086x1448)
+│   ├── shubham.jpeg
 │   ├── About.jpg
 │   ├── Barain tumor.png
 │   ├── e-comerse.png

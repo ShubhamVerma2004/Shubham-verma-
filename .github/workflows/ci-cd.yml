@@ -1,0 +1,48 @@
+name: Portfolio CI/CD Pipeline
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-seo:
+    name: Validate HTML, CSS, SEO & Assets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Python runtime
+        run: python3 --version
+
+      - name: Run portfolio & SEO validation suite
+        run: python3 .github/scripts/validate_site.py
+
+  package-dist:
+    name: Package Production Static Artifact
+    needs: validate-and-seo
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Assemble clean production bundle
+        run: |
+          mkdir -p dist
+          cp index.html 404.html _headers robots.txt sitemap.xml manifest.webmanifest googlec6f1e1e36cfe49f0.html dist/
+          cp -r CSS Document Image Video dist/
+
+      - name: Upload production artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-dist
+          path: dist/
+          retention-days: 14

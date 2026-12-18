@@ -1,0 +1,7 @@
+# Netlify Deployment Configuration
+[build]
+  publish = "."
+  command = "echo 'Pure HTML/CSS static site ready for publish'"
+
+[build.environment]
+  NODE_VERSION = "20"
