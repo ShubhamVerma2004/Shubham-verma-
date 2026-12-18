@@ -1,0 +1,16 @@
+{
+  "name": "Shubham Kumar Verma — Developer Portfolio",
+  "short_name": "Shubham Verma",
+  "description": "Full Stack Web Developer, WordPress Custom Plugin Architect & Python Django / AI Engineer based in New Delhi, available worldwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#061713",
+  "icons": [
+    {
+      "src": "Image/shubham.jpeg",
+      "sizes": "1086x1448",
+      "type": "image/jpeg"
+    }
+  ]
+}
