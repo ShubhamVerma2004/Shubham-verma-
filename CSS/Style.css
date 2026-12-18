@@ -1836,14 +1836,17 @@ button, input, textarea, select {
 .skills-groups-wrap {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-top: 8px;
+  gap: 12px;
+  margin-top: 10px;
 }
 
 .skills-group-row {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--ub-cream);
+  border: 1px solid var(--ub-line);
 }
 
 .skills-group-label {
@@ -1856,6 +1859,13 @@ button, input, textarea, select {
 
 .skills-group-row .skills-clean-list {
   margin-top: 0;
+  gap: 7px;
+}
+
+.skills-group-row .skill-clean-tag {
+  background: var(--ub-paper);
+  padding: 5px 12px;
+  font-size: 12.5px;
 }
 
 /* ── Projects Controls Bar & Search ── */
@@ -2543,6 +2553,44 @@ body:has(#theme-toggle-cb:checked),
   }
   .contact-form-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .tech-clean-strip {
+    padding: 16px 0;
+  }
+  .tech-clean-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .tech-clean-pill {
+    width: 100%;
+    justify-content: center;
+    padding: 9px 10px;
+    font-size: 12px;
+    gap: 6px;
+    text-align: center;
+  }
+  .tech-clean-pill i {
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .tech-clean-pill:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .skills-group-row {
+    padding: 12px;
+  }
+  .skills-group-row .skills-clean-list {
+    gap: 6px;
+  }
+  .skills-group-row .skill-clean-tag {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 12px;
+    padding: 6px 10px;
   }
 }
 
