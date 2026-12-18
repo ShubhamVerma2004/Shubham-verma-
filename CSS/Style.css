@@ -2508,10 +2508,20 @@ body:has(#theme-toggle-cb:checked),
 #theme-toggle-cb:checked ~ .page-shell .btn-primary-green:hover,
 #theme-toggle-cb:checked ~ .page-shell .btn-nav-cv:hover,
 #theme-toggle-cb:checked ~ .page-shell .btn-card-primary:hover,
-#theme-toggle-cb:checked ~ .page-shell .back-to-top-btn:hover {
+#theme-toggle-cb:checked ~ .page-shell .back-to-top-btn:hover,
+#theme-toggle-cb:checked ~ .page-shell .nav-brand-modern:hover .brand-monogram-box {
   background: #C9A227 !important;
   border-color: #C9A227 !important;
   color: #061713 !important;
+}
+
+#theme-toggle-cb:checked ~ .page-shell .nav-social-chip:hover,
+#theme-toggle-cb:checked ~ .page-shell .skill-clean-tag:hover,
+#theme-toggle-cb:checked ~ .page-shell .sv-modal-close:hover,
+#theme-toggle-cb:checked ~ .page-shell .footer-social-btn:hover {
+  background: #66733F;
+  border-color: #B6C67D;
+  color: #FFFFFF;
 }
 
 #theme-toggle-cb:checked ~ .page-shell .project-badge-tag,
