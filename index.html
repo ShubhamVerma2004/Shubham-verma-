@@ -1304,7 +1304,7 @@
       <div class="container">
         <div class="footer-columns-grid">
           <!-- Brand Bio -->
-          <div>
+          <div class="footer-brand-col">
             <div class="footer-brand-title">Shubham Kumar <span>Verma</span></div>
             <p class="footer-bio-text">
               Full Stack Web Developer &amp; WordPress Plugin Architect. Building scalable, performant, and secure solutions
@@ -1322,39 +1322,57 @@
             </div>
           </div>
 
-          <!-- Quick Links -->
-          <div>
-            <div class="footer-col-heading">Navigation</div>
-            <ul class="footer-links-list">
-              <li><a href="#hero">Home</a></li>
-              <li><a href="#about">About Me</a></li>
-              <li><a href="#experience">Experience</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#services">Services</a></li>
-              <li><a href="#faq">FAQ</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
+          <!-- Quick Links (Mobile + / - Accordion) -->
+          <div class="footer-acc-col">
+            <input type="checkbox" id="footer-nav-cb" class="css-state-input footer-acc-cb">
+            <label for="footer-nav-cb" class="footer-col-heading footer-acc-toggle">
+              <span>Navigation</span>
+              <span class="acc-pm-icon" aria-hidden="true"></span>
+            </label>
+            <div class="footer-acc-body">
+              <ul class="footer-links-list">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Direct Contact Details -->
-          <div>
-            <div class="footer-col-heading">Direct Contacts</div>
-            <p class="footer-contact-p"><strong>Location:</strong> Kailash Colony, New Delhi</p>
-            <p class="footer-contact-p"><strong>Email:</strong> shubhmaverma945134@gmail.com</p>
-            <p class="footer-contact-p"><strong>Phone:</strong> +91 9451348244</p>
-            <p class="footer-contact-p"><strong>Portfolio:</strong> verma123.netlify.app</p>
+          <!-- Direct Contact Details (Mobile + / - Accordion) -->
+          <div class="footer-acc-col">
+            <input type="checkbox" id="footer-contact-cb" class="css-state-input footer-acc-cb">
+            <label for="footer-contact-cb" class="footer-col-heading footer-acc-toggle">
+              <span>Direct Contacts</span>
+              <span class="acc-pm-icon" aria-hidden="true"></span>
+            </label>
+            <div class="footer-acc-body">
+              <p class="footer-contact-p"><strong>Location:</strong> Kailash Colony, New Delhi</p>
+              <p class="footer-contact-p"><strong>Email:</strong> shubhmaverma945134@gmail.com</p>
+              <p class="footer-contact-p"><strong>Phone:</strong> +91 9451348244</p>
+              <p class="footer-contact-p"><strong>Portfolio:</strong> verma123.netlify.app</p>
+            </div>
           </div>
 
-          <!-- Resume Download -->
-          <div>
-            <div class="footer-col-heading">Resume &amp; Files</div>
-            <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">Preview or download current resume for offline
-              evaluation.</p>
-            <a href="Document/Shubham-Kumar-Verma-Resume.pdf" download class="btn-primary-green"
-              style="width:100%;padding:10px 14px;font-size:13px;">
-              <i class="fas fa-download"></i>
-              <span>Download Resume (PDF)</span>
-            </a>
+          <!-- Resume Download (Mobile + / - Accordion) -->
+          <div class="footer-acc-col">
+            <input type="checkbox" id="footer-resume-cb" class="css-state-input footer-acc-cb">
+            <label for="footer-resume-cb" class="footer-col-heading footer-acc-toggle">
+              <span>Resume &amp; Files</span>
+              <span class="acc-pm-icon" aria-hidden="true"></span>
+            </label>
+            <div class="footer-acc-body">
+              <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">Preview or download current resume for offline
+                evaluation.</p>
+              <a href="Document/Shubham-Kumar-Verma-Resume.pdf" download class="btn-primary-green"
+                style="width:100%;padding:10px 14px;font-size:13px;">
+                <i class="fas fa-download"></i>
+                <span>Download Resume (PDF)</span>
+              </a>
+            </div>
           </div>
         </div>
 

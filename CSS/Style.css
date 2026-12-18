@@ -1983,8 +1983,8 @@ button, input, textarea, select {
   flex-shrink: 0;
 }
 
-.faq-item-box[open] .faq-question-row i {
-  transform: rotate(45deg);
+.faq-item-box[open] .faq-question-row i::before {
+  content: "\f068";
 }
 
 .faq-answer-body {
@@ -2546,6 +2546,46 @@ body:has(#theme-toggle-cb:checked),
   color: #C9D5C6;
 }
 
+/* ── Footer Mobile Accordion (+ / - Icon, Pure CSS) ── */
+.acc-pm-icon {
+  display: none;
+  position: relative;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.acc-pm-icon::before,
+.acc-pm-icon::after {
+  content: "";
+  position: absolute;
+  background: var(--ub-sage);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.acc-pm-icon::before {
+  top: 50%;
+  left: 0;
+  width: 14px;
+  height: 2px;
+  transform: translateY(-50%);
+}
+
+.acc-pm-icon::after {
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 14px;
+  transform: translateX(-50%);
+}
+
+.footer-acc-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
 /* ── Responsive Additions for New Components ── */
 @media (max-width: 980px) {
   .metrics-strip-grid {
@@ -2553,6 +2593,41 @@ body:has(#theme-toggle-cb:checked),
   }
   .contact-form-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .footer-columns-grid {
+    gap: 0;
+  }
+  .footer-brand-col {
+    margin-bottom: 24px;
+  }
+  .footer-acc-col {
+    border-top: 1px solid rgba(217, 222, 208, 0.18);
+  }
+  .footer-acc-col:last-child {
+    border-bottom: 1px solid rgba(217, 222, 208, 0.18);
+  }
+  .footer-acc-toggle {
+    padding: 15px 0;
+    margin-bottom: 0;
+    cursor: pointer;
+    user-select: none;
+  }
+  .acc-pm-icon {
+    display: inline-block;
+  }
+  .footer-acc-body {
+    display: none;
+    padding-bottom: 16px;
+  }
+  .footer-acc-cb:checked ~ .footer-acc-body {
+    display: block;
+  }
+  .footer-acc-cb:checked ~ .footer-acc-toggle .acc-pm-icon::after {
+    transform: translateX(-50%) scaleY(0);
+    opacity: 0;
   }
 }
 
