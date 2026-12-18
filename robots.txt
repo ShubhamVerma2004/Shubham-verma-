@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://verma123.netlify.app/sitemap.xml
+Sitemap: https://shubham-kumar-verma.netlify.app/sitemap.xml

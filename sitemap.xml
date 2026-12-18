@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://verma123.netlify.app/</loc>
+    <loc>https://shubham-kumar-verma.netlify.app/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://verma123.netlify.app/Image/er-shubham-kumar-verma.jpeg</image:loc>
+      <image:loc>https://shubham-kumar-verma.netlify.app/Image/er-shubham-kumar-verma.jpeg</image:loc>
       <image:title>Er. Shubham Kumar Verma - Full Stack Web &amp; WordPress Developer</image:title>
       <image:caption>Portrait of Er. Shubham Kumar Verma (Shubham Kumar Verma), Full Stack Web Developer and WordPress Plugin Architect in New Delhi, India.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://verma123.netlify.app/Document/Shubham-Kumar-Verma-Resume.pdf</loc>
+    <loc>https://shubham-kumar-verma.netlify.app/Document/Shubham-Kumar-Verma-Resume.pdf</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
